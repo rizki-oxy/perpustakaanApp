@@ -2,6 +2,7 @@
 .vs/
 bin/
 obj/
+*.vbproj.user
 
 # File koneksi database
 Koneksi.vb
